@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+
+# Build
+target/
+build/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
