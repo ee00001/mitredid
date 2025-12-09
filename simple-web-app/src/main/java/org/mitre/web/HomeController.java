@@ -86,7 +86,16 @@ public class HomeController {
 		return "admin";
 	}
 
-	@RequestMapping("/login")
+    // 直接访问 IdP 逻辑，防止多一次重定向
+    @RequestMapping("/login")
+    public String login() {
+        String issuer = "http://localhost:8080/openid-connect-server-webapp/";
+        // 直接重定向到 OIDC 入口，带上 identifier 参数
+        return "redirect:/openid_connect_login?identifier=" + issuer;
+    }
+
+    // 原始逻辑，手动输入 IdP 地址
+	@RequestMapping("/login_manual")
 	public String login(Principal p) {
 		return "login";
 	}

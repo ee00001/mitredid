@@ -29,8 +29,13 @@
 
 	<!-- Application Loggers -->
 	<logger name="org.mitre.openid">
+		<level value="warn" />
+	</logger>
+
+	<logger name="org.mitre.openid.connect.web.AuthenticationTimeStamper">
 		<level value="info" />
 	</logger>
+
 	<logger name="org.mitre.oauth2">
 		<level value="info" />
 	</logger>
@@ -52,18 +57,23 @@
 	<logger name="org.mitre.data">
 		<level value="info" />
 	</logger>
+
+	<!-- time test Loggers	-->
+	<logger name="time">
+		<level value="debug" />
+	</logger>
 					
 	<!-- 3rdparty Loggers -->
 	<logger name="org.springframework.security.web.FilterChainProxy">
-		<level value="trace" />
+		<level value="info" />
 	</logger>
 
 	<logger name="org.springframework.security.web.firewall">
-		<level value="debug" />
+		<level value="info" />
 	</logger>
 
 	<logger name="org.springframework.security">
-		<level value="debug" />
+		<level value="warn" />
 	</logger>
 
 	<logger name="org.springframework.core">
@@ -75,7 +85,7 @@
 	</logger>
 
 	<logger name="org.springframework.context">
-		<level value="info" />
+		<level value="warn" />
 	</logger>
 
 	<logger name="org.springframework.web">

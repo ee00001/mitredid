@@ -37,6 +37,37 @@
 		<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
 	</listener>
 
+	<!--	time test filter -->
+	<filter>
+		<filter-name>IdPLoginStartFilter</filter-name>
+		<filter-class>time.IdPLoginStartFilter</filter-class>
+	</filter>
+
+	<filter-mapping>
+		<filter-name>IdPLoginStartFilter</filter-name>
+		<url-pattern>/login</url-pattern>
+	</filter-mapping>
+
+	<filter>
+		<filter-name>IdPAuthCodeIssueFilter</filter-name>
+		<filter-class>time.IdPAuthCodeIssueFilter</filter-class>
+	</filter>
+
+	<filter-mapping>
+		<filter-name>IdPAuthCodeIssueFilter</filter-name>
+		<url-pattern>/authorize</url-pattern>
+	</filter-mapping>
+
+	<filter>
+		<filter-name>IdPTokenProcessFilter</filter-name>
+		<filter-class>time.IdPTokenProcessFilter</filter-class>
+	</filter>
+
+	<filter-mapping>
+		<filter-name>IdPTokenProcessFilter</filter-name>
+		<url-pattern>/token</url-pattern>
+	</filter-mapping>
+
 	<!-- filter through Spring Security -->
 
 	<filter>

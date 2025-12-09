@@ -78,7 +78,7 @@ public class SSOTotalTimeFilter implements Filter{
                         : "no-session";
 
                 logger.info(
-                        "RP_TOKEN_VALIDATION_TIME ms={} sid={} uri={} code={} redirectTo={}",
+                        "SSO_TOTAL_TIME ms={} sid={} uri={} code={} redirectTo={}",
                         ms, sid, uri, code, location
                 );
 
