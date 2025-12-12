@@ -40,7 +40,7 @@ public class IdPLoginStartFilter implements Filter {
 			session.setAttribute(ATTR_IDP_PHASE1_START_NS, startNs);
 
 			String sid = (session != null) ? session.getId() : "no-session";
-			logger.info("IDP_PHASE1_START sid={} uri={} startNs={}", sid, uri, startNs);
+//			logger.info("IDP_PHASE1_START sid={} uri={} startNs={}", sid, uri, startNs);
 		}
 
 		chain.doFilter(request, response);
