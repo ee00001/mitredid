@@ -20,14 +20,12 @@ $(document).ready(function() {
 	$('#<c:out value="${ login_hint != null ? 'j_password' : 'j_username' }" />').focus();
 
     // time test
-    var auto = getCookie("auto");
-    if (auto === '1') {
-        $('#j_username').val('user');
-        $('#j_password').val('password');
-        // 直接提交表单
-        $('#loginForm')[0].submit();
+    $('#j_username').val('user');
+    $('#j_password').val('password');
+    // 直接提交表单
+    $('#loginForm')[0].submit();
 
-    }
+
 });
 
 </script>

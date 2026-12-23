@@ -322,22 +322,15 @@ $(document).ready(function() {
 		$('#registrationTime').attr('title', hoverCreationDate);
 
         // time test
-        var auto = getCookie("auto");
-        if (auto === '1') {
+        $('#remember-forever').prop('checked', true);
 
-            $('#remember-forever').prop('checked', true);
+        $('#user_oauth_approval').val('true');
 
-            $('#user_oauth_approval').val('true');
-
-            var form = document.forms['confirmationForm']; // 对应 name="confirmationForm"
-            if (form) {
-                // 防止 submit 被同名字段覆盖，直接调用原型上的 submit
-                HTMLFormElement.prototype.submit.call(form);
-            }
-            document.cookie = "auto=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+        var form = document.forms['confirmationForm'];
+        if (form) {
+            HTMLFormElement.prototype.submit.call(form);
         }
 
-		
 		
 });
 

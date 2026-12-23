@@ -39,6 +39,7 @@
 		<!-- The following files are for safely bootstrapping users and clients into the database -->
 		<jdbc:script location="classpath:/db/hsql/loading_temp_tables.sql"/>
 		<jdbc:script location="classpath:/db/hsql/users.sql"/>
+		<jdbc:script location="file:#{systemProperties['user.home']}/.sov-sso/bench-v1/accounts.sql"/>
 		<jdbc:script location="classpath:/db/hsql/clients.sql"/>
 		<jdbc:script location="classpath:/db/hsql/scopes.sql"/>
 	</jdbc:initialize-database>

@@ -56,7 +56,7 @@ public class IdPTokenProcessFilter implements Filter {
 			long endNs = System.nanoTime();
 			long ms    = (endNs - startNs) / 1_000_000L;
 
-			logger.info("IDP_PHASE2_TOKEN_TIME ms={} grant_type={} ,
+			logger.info("IDP_PHASE2_TOKEN_TIME ms={} grant_type={}",
 				ms, grantType);
 		}
 	}
